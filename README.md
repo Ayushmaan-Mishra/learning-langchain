@@ -43,9 +43,10 @@ Copy-Item .env.example .env
 python test.py
 python 1.LLMs/1.llm_demo.py
 python 2.ChatModels/chatmodel_gemini.py
+python -m streamlit run .\Langchain_prompt\prompt_ui.py
 ```
 
-The model examples require a valid API key and access to the configured Gemini model. These scripts are part of an ongoing learning project and may evolve as I explore different model integrations.
+The model examples and Streamlit app require a valid API key and access to the configured Gemini model. These scripts are part of an ongoing learning project and may evolve as I explore different model integrations.
 
 ## Learning roadmap
 
